@@ -1,0 +1,1 @@
+Here I will add all the scripts and tips for Django projects.
