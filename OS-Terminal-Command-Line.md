@@ -1,1 +1,4 @@
-Welcome to the New_in_China wiki!
+Welcome to the New_in_China wiki! Here I will collect and organize all the terminal command line so that to make your programming life easier. 
+
+# ln(linkname)
+https://www.computerhope.com/unix/uln.htm
