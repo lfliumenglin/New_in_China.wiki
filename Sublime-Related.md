@@ -6,3 +6,9 @@ https://olivierlacan.com/posts/launch-sublime-text-3-from-the-command-line/
 **For Sublime Text3:
 
 `sudo ln -s "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" /usr/local/bin/sublime`
+
+### 2. Shortcut Keys:
+1. Uppercase and Lowercase Conversion
+
+`cmd + KU Transform to Uppercase`
+`cmd + KL Transform to Lowercase`
