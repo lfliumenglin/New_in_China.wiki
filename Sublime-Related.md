@@ -10,5 +10,10 @@ https://olivierlacan.com/posts/launch-sublime-text-3-from-the-command-line/
 ### 2. Shortcut Keys:
 1. Uppercase and Lowercase Conversion
 
-`cmd + KU Transform to Uppercase`
-`cmd + KL Transform to Lowercase`
+Transform to Uppercase
+
+`cmd + KU`
+
+Transform to Lowercase
+
+`cmd + KL`
